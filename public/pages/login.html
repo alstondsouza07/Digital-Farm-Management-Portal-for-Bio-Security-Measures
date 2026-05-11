@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | FarmSecure</title>
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="card auth-card">
+      <a class="brand" href="/"><span class="brand-icon"><i data-lucide="leaf"></i></span>FarmSecure</a>
+      <h1>Welcome back</h1>
+      <p>Sign in to manage your farm's biosecurity records.</p>
+      <form id="loginForm" class="form-grid" novalidate>
+        <div class="field"><label>Email</label><input type="email" name="email" required><span class="error" data-error="email"></span></div>
+        <div class="field"><label>Password</label><input type="password" name="password" required><span class="error" data-error="password"></span></div>
+        <button class="btn btn-primary" type="submit">Sign In</button>
+      </form>
+      <div class="auth-meta"><a href="#">Forgot password?</a><a href="/register.html">Create account</a></div>
+    </section>
+  </main>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

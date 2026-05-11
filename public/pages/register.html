@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | FarmSecure</title>
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="card auth-card">
+      <a class="brand" href="/"><span class="brand-icon"><i data-lucide="leaf"></i></span>FarmSecure</a>
+      <h1>Create your portal</h1>
+      <p>Set up your digital farm biosecurity workspace.</p>
+      <form id="registerForm" class="form-grid" novalidate>
+        <div class="field"><label>Name</label><input name="name" required><span class="error" data-error="name"></span></div>
+        <div class="field"><label>Farm Name</label><input name="farmName" required><span class="error" data-error="farmName"></span></div>
+        <div class="field"><label>Email</label><input type="email" name="email" required><span class="error" data-error="email"></span></div>
+        <div class="field"><label>Password</label><input type="password" name="password" required minlength="8"><span class="error" data-error="password"></span></div>
+        <div class="field"><label>Confirm Password</label><input type="password" name="confirmPassword" required><span class="error" data-error="confirmPassword"></span></div>
+        <div class="field"><label>Role</label><select name="role"><option value="farmer">Farmer</option><option value="veterinarian">Veterinarian</option><option value="agri_officer">Agri-Officer</option></select><span class="error" data-error="role"></span></div>
+        <button class="btn btn-primary" type="submit">Create Account</button>
+      </form>
+      <div class="auth-meta"><span>Already registered?</span><a href="/login.html">Sign in</a></div>
+    </section>
+  </main>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
